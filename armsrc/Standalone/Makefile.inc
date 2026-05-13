@@ -37,6 +37,10 @@ endif
 ifneq (,$(findstring WITH_STANDALONE_LF_EM4100RWC,$(APP_CFLAGS)))
     SRC_STANDALONE = lf_em4100rwc.c
 endif
+# WITH_STANDALONE_LF_H10306BRUTE
+ifneq (,$(findstring WITH_STANDALONE_LF_H10306BRUTE,$(APP_CFLAGS)))
+    SRC_STANDALONE = lf_h10306brute.c
+endif
 # WITH_STANDALONE_LF_HIDBRUTE
 ifneq (,$(findstring WITH_STANDALONE_LF_HIDBRUTE,$(APP_CFLAGS)))
     SRC_STANDALONE = lf_hidbrute.c
